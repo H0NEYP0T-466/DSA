@@ -1,3 +1,5 @@
+![DSA project banner](docs/assets/banner.svg)
+
 # 📝 DSA: Master Data Structures & Algorithms 🚀
 
 ![License](https://img.shields.io/github/license/H0NEYP0T-466/DSA?color=blue&style=flat-square)
