@@ -1,24 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-<title id="t">DSA — Data Structures and Algorithms</title><desc id="d">A chalkboard of C++ data structure experiments: a binary search tree, an indexed array, a linked list, and a graph traversal.</desc>
-<defs><pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#2d514b" stroke-width=".6" opacity=".7"/></pattern></defs>
-<rect width="1200" height="320" fill="#112e2a"/><rect x="14" y="14" width="1172" height="292" rx="8" stroke="#6c9885" stroke-width="2" fill="url(#paper)"/>
-<g font-family="monospace" fill="#d4ead9">
-<text x="36" y="40" font-size="18" fill="#a4c6b7">01 / INDEXED ARRAY</text>
-<g stroke="#a6d8b0" stroke-width="2" fill="#183a34"><rect x="38" y="56" width="54" height="42"/><rect x="92" y="56" width="54" height="42"/><rect x="146" y="56" width="54" height="42" fill="#426454"/><rect x="200" y="56" width="54" height="42"/></g>
-<g text-anchor="middle" font-size="22"><text x="65" y="84">2</text><text x="119" y="84">6</text><text x="173" y="84">9</text><text x="227" y="84">12</text></g>
-<g text-anchor="middle" font-size="14" fill="#a4c6b7"><text x="65" y="115">0</text><text x="119" y="115">1</text><text x="173" y="115">2</text><text x="227" y="115">3</text></g>
-<text x="36" y="164" font-size="18" fill="#a4c6b7">02 / LINKED LIST</text>
-<g fill="#21453b" stroke="#f6d995" stroke-width="2"><rect x="39" y="176" width="64" height="42" rx="6"/><rect x="126" y="176" width="64" height="42" rx="6"/><rect x="213" y="176" width="64" height="42" rx="6"/><path d="M103 197H126M190 197H213" fill="none"/></g>
-<g fill="#f6d995" font-size="22" text-anchor="middle"><text x="71" y="203">A</text><text x="158" y="203">B</text><text x="245" y="203">C</text></g>
-<text x="36" y="259" font-size="18" fill="#a4c6b7">stack / queue / heap</text>
-<path d="M40 278h225" stroke="#a4c6b7" stroke-dasharray="6 7"/>
-<text x="936" y="40" font-size="18" fill="#a4c6b7">03 / BINARY SEARCH</text>
-<g stroke="#a6d8b0" stroke-width="2.6" fill="none"><path d="M1048 76L985 130M1048 76L1111 130M985 130L951 180M985 130L1019 180M1111 130L1077 180M1111 130L1145 180"/></g>
-<g fill="#163b32" stroke="#a6d8b0" stroke-width="2"><circle cx="1048" cy="76" r="22" fill="#375b43"/><circle cx="985" cy="130" r="22"/><circle cx="1111" cy="130" r="22"/><circle cx="951" cy="180" r="17"/><circle cx="1019" cy="180" r="17"/><circle cx="1077" cy="180" r="17"/><circle cx="1145" cy="180" r="17"/></g>
-<g font-size="18" text-anchor="middle"><text x="1048" y="82">8</text><text x="985" y="136">4</text><text x="1111" y="136">12</text><text x="951" y="186">2</text><text x="1019" y="186">6</text><text x="1077" y="186">10</text><text x="1145" y="186">14</text></g>
-<text x="935" y="225" font-size="18" fill="#a4c6b7">04 / GRAPH TRAVERSAL</text>
-<path d="M958 272L1000 251 1051 271 1102 249 1150 274M1000 251L1102 249M1051 271L1150 274" stroke="#a6d8b0" stroke-width="3" fill="none"/>
-<g fill="#f6d995"><circle cx="958" cy="272" r="8"/><circle cx="1000" cy="251" r="8"/><circle cx="1051" cy="271" r="8"/><circle cx="1102" cy="249" r="8"/><circle cx="1150" cy="274" r="8"/></g></g>
-<path d="M307 38V282M903 38V282" stroke="#6c9885" stroke-width="2" stroke-dasharray="5 7"/>
-<g text-anchor="middle"><text x="600" y="151" font-family="Georgia,serif" font-size="122" font-weight="bold" fill="#f6d995">DSA</text><text x="600" y="198" font-family="Arial,sans-serif" font-size="32" font-weight="bold" fill="#f3f7ee">Data Structures &amp; Algorithms</text><text x="600" y="235" font-family="monospace" font-size="23" fill="#a6d8b0">C++ implementations &amp; problems</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">DSA — Data Structures &amp; Algorithms in C++</title><desc id="desc">A sculptural branching tree with luminous jade nodes and copper connections, evoking classic C++ data structures.</desc>
+<defs>
+<radialGradient id="bg" cx=".22" cy=".48" r=".85"><stop stop-color="#214943"/><stop offset=".62" stop-color="#12272b"/><stop offset="1" stop-color="#071518"/></radialGradient>
+<radialGradient id="node" cx=".3" cy=".2" r=".85"><stop stop-color="#eaffcc"/><stop offset=".2" stop-color="#aee5a0"/><stop offset=".6" stop-color="#50a98d"/><stop offset="1" stop-color="#1b5b63"/></radialGradient>
+<linearGradient id="rod" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6dfa5"/><stop offset=".45" stop-color="#b98f56"/><stop offset="1" stop-color="#6b5c43"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#82f0bd" stop-opacity=".32"/><stop offset="1" stop-color="#82f0bd" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+<g transform="translate(332 155)">
+<ellipse rx="300" ry="148" fill="url(#halo)"/><ellipse cx="0" cy="139" rx="238" ry="22" fill="#030d10" opacity=".4"/>
+<!-- sculptural metal branches -->
+<g stroke="#06171c" stroke-width="18" stroke-linecap="round" fill="none" opacity=".5" transform="translate(6 8)"><path d="M0 -104L-120 -35M0 -104L120 -35M-120 -35L-185 64M-120 -35L-61 80M120 -35L61 80M120 -35L185 64"/></g>
+<g stroke="url(#rod)" stroke-width="12" stroke-linecap="round" fill="none"><path d="M0 -104L-120 -35M0 -104L120 -35M-120 -35L-185 64M-120 -35L-61 80M120 -35L61 80M120 -35L185 64"/></g>
+<g stroke="#fff2bf" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"><path d="M-3 -108L-123 -39M-2 -108L117 -40M-125 -38L-191 59M-124 -37L-65 75M115 -38L55 76M116 -38L180 59"/></g>
+<g fill="url(#node)" stroke="#b9efcc" stroke-width="1.5"><circle cy="-104" r="38"/><circle cx="-120" cy="-35" r="31"/><circle cx="120" cy="-35" r="31"/><circle cx="-185" cy="64" r="26"/><circle cx="-61" cy="80" r="26"/><circle cx="61" cy="80" r="26"/><circle cx="185" cy="64" r="26"/></g>
+<g fill="#e6ffe0" opacity=".67"><ellipse cx="-10" cy="-118" rx="10" ry="5"/><ellipse cx="-130" cy="-46" rx="8" ry="4"/><ellipse cx="111" cy="-46" rx="8" ry="4"/><ellipse cx="-192" cy="55" rx="7" ry="3"/><ellipse cx="-68" cy="71" rx="7" ry="3"/><ellipse cx="54" cy="71" rx="7" ry="3"/><ellipse cx="178" cy="55" rx="7" ry="3"/></g>
+<g fill="#b8ddd0" opacity=".6"><circle cx="-248" cy="-78" r="2"/><circle cx="-203" cy="-113" r="3"/><circle cx="255" cy="-25" r="3"/><circle cx="205" cy="-116" r="2"/><circle cx="236" cy="106" r="2"/><circle cx="-223" cy="119" r="2"/></g>
+</g>
+<g transform="translate(690 0)"><path d="M0 76H440" stroke="#bda36c" stroke-width="2" opacity=".45"/><text y="174" font-family="Georgia,serif" font-size="118" font-weight="bold" fill="#f7e5b7" letter-spacing="-3">DSA</text><text y="224" font-family="Arial,sans-serif" font-size="31" font-weight="600" fill="#e7f4e9">Data Structures &amp; Algorithms</text><text y="258" font-family="Arial,sans-serif" font-size="23" fill="#a8cbbf">in C++</text></g>
 </svg>
